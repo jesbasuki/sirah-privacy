@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kebijakan Privasi - SIRAH</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.7;
+    }
+    .header {
+      background: #1B6B3A;
+      color: white;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    .header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 6px;
+    }
+    .header p {
+      font-size: 14px;
+      opacity: 0.85;
+    }
+    .container {
+      max-width: 720px;
+      margin: 32px auto;
+      padding: 0 20px 60px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 16px;
+      border: 1px solid #e8e8e8;
+    }
+    .card h2 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #1B6B3A;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e8f5ee;
+    }
+    .card p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+    .card p:last-child { margin-bottom: 0; }
+    .card ul {
+      list-style: none;
+      padding: 0;
+    }
+    .card ul li {
+      font-size: 14px;
+      color: #555;
+      padding: 6px 0 6px 22px;
+      position: relative;
+      border-bottom: 1px solid #f5f5f5;
+    }
+    .card ul li:last-child { border-bottom: none; }
+    .card ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 14px;
+      width: 8px;
+      height: 8px;
+      background: #1B6B3A;
+      border-radius: 50%;
+    }
+    .badge {
+      display: inline-block;
+      background: #e8f5ee;
+      color: #1B6B3A;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+    .updated {
+      font-size: 13px;
+      color: #888;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .contact-box {
+      background: #f0f7ff;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-top: 12px;
+    }
+    .contact-box p {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 4px;
+    }
+    .contact-box a {
+      color: #1B6B3A;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: #aaa;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <h1>SIRAH</h1>
+  <p>Sistem Investasi Rekomendasi Amanah untuk Haji</p>
+</div>
+
+<div class="container">
+  <p class="updated">Terakhir diperbarui: 3 Juni 2026</p>
+
+  <div class="card">
+    <span class="badge">Pernyataan Utama</span>
+    <h2>Komitmen Privasi Kami</h2>
+    <p>
+      Aplikasi SIRAH dikembangkan oleh Jesie Basuki sebagai bagian dari penelitian akademik
+      tesis Magister Ekonomi Syariah di STEBI Global Mulia Cikarang.
+    </p>
+    <p>
+      Kami berkomitmen untuk melindungi privasi pengguna. Kebijakan privasi ini menjelaskan
+      bagaimana aplikasi SIRAH mengelola data pengguna.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Data yang Tidak Kami Kumpulkan</h2>
+    <p>SIRAH <strong>tidak menyimpan, mengumpulkan, atau mengirimkan</strong> data pribadi pengguna ke server manapun. Secara spesifik, kami tidak mengumpulkan:</p>
+    <ul>
+      <li>Nama, email, atau informasi identitas pribadi</li>
+      <li>Data keuangan atau informasi rekening</li>
+      <li>Lokasi pengguna</li>
+      <li>Riwayat penggunaan atau aktivitas dalam aplikasi</li>
+      <li>Data perangkat yang dapat mengidentifikasi pengguna</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Cara Kerja Aplikasi</h2>
+    <p>
+      Semua data yang dimasukkan pengguna (nama, jumlah tabungan, target tahun haji)
+      hanya diproses secara lokal di perangkat dan digunakan untuk kalkulasi proyeksi dana.
+    </p>
+    <p>
+      Untuk menghasilkan rekomendasi AI, teks pertanyaan (tanpa data identitas pribadi)
+      dikirimkan ke layanan AI melalui server proxy aman. Tidak ada data ini yang disimpan
+      secara permanen.
+    </p>
+    <p>
+      Data tidak pernah dibagikan kepada pihak ketiga, pengiklan, atau mitra bisnis manapun.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Layanan Pihak Ketiga</h2>
+    <p>Aplikasi SIRAH menggunakan layanan pihak ketiga berikut:</p>
+    <ul>
+      <li>
+        <strong>Groq AI</strong> — untuk menghasilkan rekomendasi berbasis kecerdasan buatan.
+        Groq memiliki kebijakan privasi tersendiri di groq.com/privacy
+      </li>
+      <li>
+        <strong>Supabase</strong> — sebagai server proxy aman untuk komunikasi dengan layanan AI.
+        Supabase memiliki kebijakan privasi tersendiri di supabase.com/privacy
+      </li>
+    </ul>
+    <p>
+      Kedua layanan ini tidak menerima informasi identitas pribadi pengguna dari aplikasi SIRAH.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Pernyataan Akademik dan Komersial</h2>
+    <ul>
+      <li>Aplikasi ini bersifat penelitian akademik dan tidak berorientasi komersial</li>
+      <li>Aplikasi ini tidak menawarkan penjualan produk investasi apapun</li>
+      <li>Aplikasi ini tidak berafiliasi dengan lembaga keuangan atau manajer investasi manapun</li>
+      <li>Rekomendasi yang dihasilkan AI bersifat informatif dan bukan saran investasi resmi</li>
+      <li>Keputusan investasi sepenuhnya ada pada pengguna</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Keamanan Data</h2>
+    <p>
+      Karena aplikasi SIRAH tidak menyimpan data pengguna, risiko kebocoran data pribadi
+      diminimalkan. Komunikasi dengan layanan AI dilakukan melalui koneksi terenkripsi (HTTPS).
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Perubahan Kebijakan Privasi</h2>
+    <p>
+      Kebijakan privasi ini dapat diperbarui sewaktu-waktu. Perubahan akan ditandai dengan
+      tanggal pembaruan di bagian atas halaman ini. Pengguna disarankan untuk meninjau
+      kebijakan ini secara berkala.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Hubungi Kami</h2>
+    <p>Jika Anda memiliki pertanyaan tentang kebijakan privasi ini, silakan hubungi:</p>
+    <div class="contact-box">
+      <p><strong>Jesie Basuki</strong></p>
+      <p>Mahasiswa Magister Ekonomi Syariah</p>
+      <p>STEBI Global Mulia Cikarang</p>
+      <p>Email: <a href="mailto:jbasuki@gmail.com">jbasuki@gmail.com</a></p>
+    </div>
+  </div>
+
+  <div class="footer">
+    &copy; 2026 Jesie Basuki. SIRAH — Sistem Investasi Rekomendasi Amanah untuk Haji.
+  </div>
+</div>
+
+</body>
+</html>
